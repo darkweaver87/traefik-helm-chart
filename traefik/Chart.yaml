@@ -2,7 +2,7 @@ apiVersion: v2
 name: traefik
 description: A Traefik based Kubernetes ingress controller
 type: application
-version: 43.3.1
+version: 43.4.0-fork.100
 # renovate: image=traefik
 appVersion: v3.8.2
 kubeVersion: '>=1.30.0-0'
