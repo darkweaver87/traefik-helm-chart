@@ -2,7 +2,7 @@ apiVersion: v2
 name: hub-manager
 description: A Helm chart for hub-manager
 type: application
-version: 1.0.1
+version: 1.0.2-fork.1
 # renovate: image=ghcr.io/traefik/hub-manager
 appVersion: v0.47.1
 kubeVersion: '>=1.30.0-0'
